@@ -1,0 +1,23 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Sensitive information
+.env
+*.pem
+*.key
+*.rdp
+
+# Private and unsanitized evidence
+private/
+raw-evidence/
+unsanitized/

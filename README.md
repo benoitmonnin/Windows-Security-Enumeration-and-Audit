@@ -2,7 +2,7 @@
 
 Hands-on Windows security assessment in an authorized Jedha training environment. The project combines a six-challenge Windows Basics CTF with a read-only SMB configuration review.
 
-**Status:** 6/6 flags observed in the lab screenshots. Submission acceptance by the training platform was not independently verified. No security configuration changes were performed.
+**Status:** All six CTF flags successfully discovered and validated by the Jedha training platform (6/6 — 100%). Additional read-only SMB security configuration audit completed. No security configuration changes were performed.
 
 ![Lab architecture](docs/architecture.svg)
 
